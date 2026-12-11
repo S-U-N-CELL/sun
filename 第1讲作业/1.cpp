@@ -1,3 +1,8 @@
+/*
+ * 第1讲作业 - 题号 1
+ * 题目：企业利润奖金计算（分段计算不同利润率）
+ */
+
 #include <iostream>
 using namespace std;
 int main()

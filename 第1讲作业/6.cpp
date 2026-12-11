@@ -1,3 +1,8 @@
+/*
+ * 第1讲作业 - 题号 6
+ * 题目：输出九九乘法表
+ */
+
 #include <iostream>
 using namespace std;
 

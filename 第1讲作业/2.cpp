@@ -1,3 +1,8 @@
+/*
+ * 第1讲作业 - 题号 2
+ * 题目：电影评分评价（根据评分输出评价）
+ */
+
 #include<iostream>
 #include<windows.h>
 using namespace std;

@@ -1,3 +1,8 @@
+/*
+ * 第1讲作业 - 题号 4
+ * 题目：水仙花数（三位数的各位数字立方和等于自身）
+ */
+
 #include <iostream>
 using namespace std;
 

@@ -1,3 +1,8 @@
+/*
+ * 第1讲作业 - 题号 7
+ * 题目：兔子繁殖问题（斐波那契数列）
+ */
+
 #include <iostream>
 using namespace std;
 int main()

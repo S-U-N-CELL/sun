@@ -1,3 +1,8 @@
+/*
+ * 第1讲作业 - 题号 3
+ * 题目：回文字符串判断
+ */
+
 #include<iostream>
 #include<string>
 using namespace std;

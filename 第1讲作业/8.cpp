@@ -1,3 +1,8 @@
+/*
+ * 第1讲作业 - 题号 8
+ * 题目：猴子吃桃问题（倒推）
+ */
+
 #include <iostream>
 using namespace std;
 
